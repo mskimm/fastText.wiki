@@ -5,3 +5,4 @@
 ```
 WikiExtractor.py -o /path/to/outputDir --json /path/to/wikipedia.dumps.xml
 ```
+3. pip install konlpy
