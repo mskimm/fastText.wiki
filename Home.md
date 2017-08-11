@@ -2,4 +2,6 @@
 
 1. wikipedia xml dumps
 2. https://github.com/attardi/wikiextractor 전처리
-
+```
+WikiExtractor.py -o /path/to/outputDir --json /path/to/wikipedia.dumps.xml
+```
