@@ -1,1 +1,1 @@
-[arena]
+[arena-shopping-classification](arena-shopping-classification)
