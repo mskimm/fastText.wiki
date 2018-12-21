@@ -1,1 +1,1 @@
-[arena-shopping-classification](arena-shopping-classification)
+[arena-shopping-classification](https://github.com/mskimm/fastText/wiki/arena-shopping-classification)
